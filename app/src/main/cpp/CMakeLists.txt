@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project("linha")
+add_library(linha SHARED native-lib.cpp)
+target_compile_options(linha PRIVATE -O2)
+find_library(log-lib log)
+target_link_libraries(linha ${log-lib})
